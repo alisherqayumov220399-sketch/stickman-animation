@@ -7,3 +7,6 @@ node_modules/
 __pycache__/
 *.pyc
 autopilot-work/
+
+# Local Python environment created by ./setup.sh
+.venv/
