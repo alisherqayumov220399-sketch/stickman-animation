@@ -1,0 +1,2112 @@
+{
+  "fingerprint": "c08c333d2e9025efea1a02056ab25e8d6e68ad3c51a13474c6b93e3c8dceb2d9",
+  "preview_seconds": 8.6,
+  "output": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview.mp4",
+  "output_sha256": "a5fd99a8aee2ab6326b92b685ad41d22edbe62f33063add87d6393087b967555",
+  "original_voice_sha256": "309cdc0a127a3e4f79f43e258c91aac704b8c3f63b4230245054ca1eb69007a3",
+  "original_voice_duration": 117.91093,
+  "voice_rate": "unchanged; explicit leading source trim/padding only",
+  "frames": 258,
+  "duration": 8.6,
+  "cache_hits": 0,
+  "shot_count": 3,
+  "full_decode": "pass",
+  "caption_count": 6,
+  "human_review": "required; technical checks are not acceptance",
+  "inputs": [
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/door-after-framed.jpg",
+      "sha256": "5371f4ee19e262f45f336a064e452f741b172ae9eebd3130be634b7d0d29f84c"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/door-before-framed.jpg",
+      "sha256": "70f20b3425842d100d1c182ad6d314879241cb1d84021f34117a01fc313d49b9"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/house-exterior.png",
+      "sha256": "1826ad3686fb5ae3f2f976cc7da48d9d523f9f19fea5508f43bb89db761111d6"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/office-a.png",
+      "sha256": "5be16be8ac8892a5dec779d7dfccd038b06461373970344a9bd0139dbc09120a"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/office-b.png",
+      "sha256": "4287c11921424cf2394cc81519b7df2330f696da721dfff4c96421d2ec34c318"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/narration.wav",
+      "sha256": "309cdc0a127a3e4f79f43e258c91aac704b8c3f63b4230245054ca1eb69007a3"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/sound/door-open.ogg",
+      "sha256": "4ab93bab96522d8eb109ff96dc57cb6765deb02448fe14c10472084be5bb2a0b"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/sound/key-lock.wav",
+      "sha256": "cb98b72a1a6f139697d81d7e01b3f321d307594876d04e0496a79c68abb2c57c"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/sound/music-classic-horror-1.mp3",
+      "sha256": "4c24dd0c10537e2b4365f36a0a0b663fb3ae1e3b0dab9d5c4193ac06ddedc7fd"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/sound/night-outdoor.ogg",
+      "sha256": "5af2486b996457462cebb0f50beeb7014a9ca973b00605171c05b11671124fc6"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/sound/office-drone.wav",
+      "sha256": "222545244c0eed4bb924a3616d1103156d942776681634698f7fa3b11fe99b9d"
+    },
+    {
+      "path": "/home/user/stickman-animation/productions/doorbell-camera/film/sound/phone.wav",
+      "sha256": "5c562a456a5ca41137731230fbd2d47f6303f228784c95460416dc2cf1104cb9"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/b4/reference-01-motor-room.png",
+      "sha256": "23a4dd6c5d1141bfddacd381525a1d96e82be81b070b2d63acbc58d7a8fe13fa"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/b4/reference-02-rooftop.png",
+      "sha256": "ad1cfb7b30d9e1aa44130760781dce91c29febf4e2688a8362b9b5443466ffeb"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/b4/reference-03-driver.png",
+      "sha256": "364a80b28843e14b55addd3114aed9c113d91a56885d8cd25d46fc964a90fb9e"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/b4/reference-04-street.png",
+      "sha256": "5167ca2b1d904481feb0d6b8590c85c6a5e223dc8e9bca6943d6baf98dbff2d4"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/b4/reference-05-opposite-rooftop.png",
+      "sha256": "80a33dd11c830525e475ef8d1ffb62c5fd47131b14af01edf59dd1137ff71769"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/b4/style-lock.txt",
+      "sha256": "a724ce29b03624c13e70a8ae5a8c8209e83a48b697b28244263d3eefa0193795"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/fonts/Anton.ttf",
+      "sha256": "fd9301f2837c99df2be07cc7f0be66e9470f5354d8fcf1606027c67fcd637a53"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/fonts/Caveat.ttf",
+      "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/fonts/NotoSans.ttf",
+      "sha256": "bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d"
+    },
+    {
+      "path": "/home/user/stickman-animation/skills/directing-stickman-videos/assets/fonts/Nunito.ttf",
+      "sha256": "e67d3588b1bcf9879f814de3696f44d52153a573bf8e41d3be37837e9295ec82"
+    }
+  ],
+  "local_motion": {
+    "intervals": [],
+    "windows": []
+  },
+  "audio_tracks": {
+    "ambience": 3,
+    "dialogue": 0,
+    "file_sfx": 3,
+    "cuts": 0
+  },
+  "voice_trim_start_seconds": 0,
+  "opening_audio": {
+    "schema": "b4-opening-audio-diagnostic-v1",
+    "file": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview.mp4",
+    "sha256": "a5fd99a8aee2ab6326b92b685ad41d22edbe62f33063add87d6393087b967555",
+    "filter": "mono, highpass 250 Hz, lowpass 5000 Hz; not a physical phone test",
+    "status": "diagnostic_pass",
+    "first_perceptible_onset_seconds": 0.04,
+    "longest_quiet_gap_seconds": 0.04,
+    "flagged_gaps": [],
+    "findings": [],
+    "analyzed_seconds": 3,
+    "thresholds": {
+      "window_ms": 20,
+      "sustained_onset_ms": 40,
+      "onset_deadline_ms": 100,
+      "onset_rms_dbfs": -36,
+      "quiet_rms_dbfs": -44,
+      "quiet_gap_ms": 600
+    },
+    "physical_listening": "not performed",
+    "human_acceptance": "not implied"
+  },
+  "opening_visual": {
+    "status": "diagnostic_pass",
+    "region": {
+      "x": 640,
+      "y": 20,
+      "w": 600,
+      "h": 590
+    },
+    "meaning": "Doorbell-camera view: the figure in the narrator's gray jacket and backpack turns the key and steps through the opening front door, back to the lens.",
+    "preset": "b4-hook-v1",
+    "font_sha256": "e67d3588b1bcf9879f814de3696f44d52153a573bf8e41d3be37837e9295ec82",
+    "times": {
+      "setup": 0.16666666666666666,
+      "emphasis": 0.6666666666666666,
+      "payoff": 0.9666666666666667,
+      "before": 0.9333333333333333,
+      "transition": 1.2,
+      "after": 1.4333333333333333,
+      "hold": 1.7333333333333334
+    },
+    "end": 3,
+    "layer_ids": [
+      "hook-shadow",
+      "hook-setup",
+      "hook-payoff",
+      "hook-before",
+      "hook-after"
+    ],
+    "title_regions": [
+      {
+        "id": "hook-setup",
+        "x": 60,
+        "y": 144,
+        "w": 550,
+        "h": 180
+      },
+      {
+        "id": "hook-payoff",
+        "x": 48,
+        "y": 312,
+        "w": 574,
+        "h": 250.79999999999998
+      }
+    ],
+    "metrics": {
+      "picture_change": {
+        "mean": 0.14193870340928907,
+        "changed_fraction": 0.5736036036036036
+      },
+      "held_change": {
+        "mean": 0.14193870340928907,
+        "changed_fraction": 0.5736036036036036
+      },
+      "outside_change": {
+        "mean": 0.019619142572278866,
+        "changed_fraction": 0.041751412429378534
+      },
+      "composite_change": {
+        "mean": 0.13793434611081318,
+        "changed_fraction": 0.5684684684684684
+      },
+      "transition_from_before": {
+        "mean": 0.07099022551963605,
+        "changed_fraction": 0.4013963963963964
+      },
+      "transition_from_after": {
+        "mean": 0.07095577930872005,
+        "changed_fraction": 0.4008108108108108
+      }
+    },
+    "title_ink": [
+      {
+        "id": "hook-setup",
+        "mean": 0.048875838043215124,
+        "changed_fraction": 0.06521739130434782
+      },
+      {
+        "id": "hook-payoff",
+        "mean": 0.08383131030189851,
+        "changed_fraction": 0.18959435626102292
+      }
+    ],
+    "settle_reference": {
+      "mean": 0.036614275339765745,
+      "changed_fraction": 0.10802469135802469
+    },
+    "human_review": "required: copy meaning, fear/acting, readability, coherent art/anatomy and audio/visual sync are not established by pixel checks",
+    "output_sha256": "a5fd99a8aee2ab6326b92b685ad41d22edbe62f33063add87d6393087b967555",
+    "samples": [
+      {
+        "phase": "setup",
+        "time": 0.16666666666666666,
+        "difference": {
+          "mean": 0.005221700254176152,
+          "changed_fraction": 0
+        },
+        "regional": {
+          "mean": 0.0054878407819597035,
+          "changed_fraction": 0
+        },
+        "title": [
+          {
+            "id": "hook-setup",
+            "mean": 0.005042888867839121,
+            "changed_fraction": 0
+          },
+          {
+            "id": "hook-payoff",
+            "mean": 0.0046803495060579806,
+            "changed_fraction": 0
+          }
+        ]
+      },
+      {
+        "phase": "emphasis",
+        "time": 0.6666666666666666,
+        "difference": {
+          "mean": 0.005629584241103823,
+          "changed_fraction": 0.00005208333333333334
+        },
+        "regional": {
+          "mean": 0.00549973502914808,
+          "changed_fraction": 0
+        },
+        "title": [
+          {
+            "id": "hook-setup",
+            "mean": 0.0050464673255238585,
+            "changed_fraction": 0
+          },
+          {
+            "id": "hook-payoff",
+            "mean": 0.007248187340780685,
+            "changed_fraction": 0.00033068783068783067
+          }
+        ]
+      },
+      {
+        "phase": "payoff",
+        "time": 0.9666666666666667,
+        "difference": {
+          "mean": 0.005575004538852558,
+          "changed_fraction": 0.00001736111111111111
+        },
+        "regional": {
+          "mean": 0.005486133192016833,
+          "changed_fraction": 0
+        },
+        "title": [
+          {
+            "id": "hook-setup",
+            "mean": 0.005041625882773919,
+            "changed_fraction": 0
+          },
+          {
+            "id": "hook-payoff",
+            "mean": 0.00697873799725734,
+            "changed_fraction": 0.00011022927689594356
+          }
+        ]
+      },
+      {
+        "phase": "before",
+        "time": 0.9333333333333333,
+        "difference": {
+          "mean": 0.005589324618736352,
+          "changed_fraction": 0.00001736111111111111
+        },
+        "regional": {
+          "mean": 0.005499322852265311,
+          "changed_fraction": 0
+        },
+        "title": [
+          {
+            "id": "hook-setup",
+            "mean": 0.005045414837969523,
+            "changed_fraction": 0
+          },
+          {
+            "id": "hook-payoff",
+            "mean": 0.006993435234176802,
+            "changed_fraction": 0.00011022927689594356
+          }
+        ]
+      },
+      {
+        "phase": "transition",
+        "time": 1.2,
+        "difference": {
+          "mean": 0.005365808823530175,
+          "changed_fraction": 0.00001736111111111111
+        },
+        "regional": {
+          "mean": 0.005686038980157907,
+          "changed_fraction": 0
+        },
+        "title": [
+          {
+            "id": "hook-setup",
+            "mean": 0.004504646732552372,
+            "changed_fraction": 0
+          },
+          {
+            "id": "hook-payoff",
+            "mean": 0.006590846215029998,
+            "changed_fraction": 0.00011022927689594356
+          }
+        ]
+      },
+      {
+        "phase": "after",
+        "time": 1.4333333333333333,
+        "difference": {
+          "mean": 0.005444921023965295,
+          "changed_fraction": 0.00001736111111111111
+        },
+        "regional": {
+          "mean": 0.005413060118943835,
+          "changed_fraction": 0
+        },
+        "title": [
+          {
+            "id": "hook-setup",
+            "mean": 0.004650942502604891,
+            "changed_fraction": 0
+          },
+          {
+            "id": "hook-payoff",
+            "mean": 0.006729029060184513,
+            "changed_fraction": 0.00011022927689594356
+          }
+        ]
+      },
+      {
+        "phase": "hold",
+        "time": 1.7333333333333334,
+        "difference": {
+          "mean": 0.005656771968046633,
+          "changed_fraction": 0.00001736111111111111
+        },
+        "regional": {
+          "mean": 0.0057417417417430765,
+          "changed_fraction": 0
+        },
+        "title": [
+          {
+            "id": "hook-setup",
+            "mean": 0.004828602401776582,
+            "changed_fraction": 0
+          },
+          {
+            "id": "hook-payoff",
+            "mean": 0.0068383937937322725,
+            "changed_fraction": 0.00011022927689594356
+          }
+        ]
+      }
+    ],
+    "contact_sheet": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview-opening-contact-sheet.png"
+  },
+  "typography": {
+    "schema": 1,
+    "status": "pending_independent_review",
+    "output": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview.mp4",
+    "output_sha256": "a5fd99a8aee2ab6326b92b685ad41d22edbe62f33063add87d6393087b967555",
+    "project_fingerprint": "c08c333d2e9025efea1a02056ab25e8d6e68ad3c51a13474c6b93e3c8dceb2d9",
+    "plan_sha256": "3ef972485faad3b281b6427e9d4b5f103e951905195ed03d4dd9fb45a8e034e2",
+    "scope": {
+      "start": 0,
+      "end": 8.6
+    },
+    "metadata": {
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "duration": 8.6
+    },
+    "diagnostic": {
+      "status": "file_diagnostic_pass",
+      "frames_checked": 258,
+      "max_mean": 0.0062368373275247255,
+      "paint": [
+        {
+          "id": "opening-hook",
+          "ink": {
+            "mean": 0.062376062053449866,
+            "fraction": 0.12657196087564043
+          },
+          "entry_mid": {
+            "mean": 0.04854371961484447,
+            "fraction": 0.10910572892408012
+          },
+          "mid_settled": {
+            "mean": 0.019062394403499768,
+            "fraction": 0.06089892873777364
+          },
+          "visible": {
+            "mean": 0.06182589477337254,
+            "fraction": 0.12709594783418723
+          },
+          "members": [
+            {
+              "id": "hook-setup",
+              "ink": {
+                "mean": 0.017568137331007642,
+                "fraction": 0.02375407545412203
+              },
+              "visible": {
+                "mean": 0.017649037568761385,
+                "fraction": 0.024045179319981368
+              }
+            },
+            {
+              "id": "hook-payoff",
+              "ink": {
+                "mean": 0.044807924722442764,
+                "fraction": 0.1028178854215184
+              },
+              "visible": {
+                "mean": 0.04417685720461135,
+                "fraction": 0.10305076851420587
+              }
+            }
+          ]
+        },
+        {
+          "id": "caption-0",
+          "ink": {
+            "mean": 0.01193794605964993,
+            "fraction": 0.0232183908045977
+          },
+          "entry_mid": {
+            "mean": 0.0028432123807377294,
+            "fraction": 0.016781609195402298
+          },
+          "mid_settled": {
+            "mean": 0.011360829389226987,
+            "fraction": 0.028160919540229885
+          },
+          "visible": {
+            "mean": 0.01042761625723088,
+            "fraction": 0.01885057471264368
+          },
+          "members": []
+        },
+        {
+          "id": "caption-1",
+          "ink": {
+            "mean": 0.0363762301855609,
+            "fraction": 0.0706896551724138
+          },
+          "entry_mid": {
+            "mean": 0.00993268725114579,
+            "fraction": 0.057931034482758624
+          },
+          "mid_settled": {
+            "mean": 0.029079558260085694,
+            "fraction": 0.08126436781609195
+          },
+          "visible": {
+            "mean": 0.03210788070017284,
+            "fraction": 0.06471264367816092
+          },
+          "members": []
+        },
+        {
+          "id": "caption-2",
+          "ink": {
+            "mean": 0.0271907444970325,
+            "fraction": 0.051264367816091956
+          },
+          "entry_mid": {
+            "mean": 0.007542333408459245,
+            "fraction": 0.05080459770114942
+          },
+          "mid_settled": {
+            "mean": 0.022024040267448,
+            "fraction": 0.058850574712643676
+          },
+          "visible": {
+            "mean": 0.022438885132597144,
+            "fraction": 0.04885057471264368
+          },
+          "members": []
+        },
+        {
+          "id": "caption-3",
+          "ink": {
+            "mean": 0.03199023364134923,
+            "fraction": 0.06218390804597701
+          },
+          "entry_mid": {
+            "mean": 0.008037112162872884,
+            "fraction": 0.05333333333333334
+          },
+          "mid_settled": {
+            "mean": 0.02808639471114121,
+            "fraction": 0.0706896551724138
+          },
+          "visible": {
+            "mean": 0.02654135677259419,
+            "fraction": 0.057931034482758624
+          },
+          "members": []
+        },
+        {
+          "id": "caption-4",
+          "ink": {
+            "mean": 0.00874509803921569,
+            "fraction": 0.017011494252873564
+          },
+          "entry_mid": {
+            "mean": 0.002034708136128011,
+            "fraction": 0.011839080459770114
+          },
+          "mid_settled": {
+            "mean": 0.008271955525505234,
+            "fraction": 0.020114942528735632
+          },
+          "visible": {
+            "mean": 0.0071951017955074895,
+            "fraction": 0.013793103448275862
+          },
+          "members": []
+        },
+        {
+          "id": "caption-5",
+          "ink": {
+            "mean": 0.0121537074599955,
+            "fraction": 0.02413793103448276
+          },
+          "entry_mid": {
+            "mean": 0.003417925024415889,
+            "fraction": 0.022298850574712644
+          },
+          "mid_settled": {
+            "mean": 0.009868830290737015,
+            "fraction": 0.02735632183908046
+          },
+          "visible": {
+            "mean": 0.00995237022011872,
+            "fraction": 0.019770114942528734
+          },
+          "members": []
+        }
+      ],
+      "phase_matches": [
+        {
+          "id": "opening-hook",
+          "phase": "entry",
+          "current_error": 0.004589310471663397,
+          "alternative_error": 0.4523837817955477
+        },
+        {
+          "id": "opening-hook",
+          "phase": "mid",
+          "current_error": 0.018323609118444804,
+          "alternative_error": 0.3142011796588574
+        },
+        {
+          "id": "caption-0",
+          "phase": "entry",
+          "current_error": 0.006122161094653671,
+          "alternative_error": 0.16395354304791518
+        },
+        {
+          "id": "caption-0",
+          "phase": "mid",
+          "current_error": 0.006799629723133867,
+          "alternative_error": 0.4167746640859491
+        },
+        {
+          "id": "caption-1",
+          "phase": "entry",
+          "current_error": 0.0063618400143707725,
+          "alternative_error": 0.17209025964156044
+        },
+        {
+          "id": "caption-1",
+          "phase": "mid",
+          "current_error": 0.00658747197175705,
+          "alternative_error": 0.36691760889270786
+        },
+        {
+          "id": "caption-2",
+          "phase": "entry",
+          "current_error": 0.00882835892977878,
+          "alternative_error": 0.15221352908979804
+        },
+        {
+          "id": "caption-2",
+          "phase": "mid",
+          "current_error": 0.01032600833760731,
+          "alternative_error": 0.3756184163806388
+        },
+        {
+          "id": "caption-3",
+          "phase": "entry",
+          "current_error": 0.007459403809256376,
+          "alternative_error": 0.15420780881963042
+        },
+        {
+          "id": "caption-3",
+          "phase": "mid",
+          "current_error": 0.008275211650655761,
+          "alternative_error": 0.3997017151379585
+        },
+        {
+          "id": "caption-4",
+          "phase": "entry",
+          "current_error": 0.0068465670096421235,
+          "alternative_error": 0.16445997540930582
+        },
+        {
+          "id": "caption-4",
+          "phase": "mid",
+          "current_error": 0.0070399244034963174,
+          "alternative_error": 0.42359240885109106
+        },
+        {
+          "id": "caption-5",
+          "phase": "entry",
+          "current_error": 0.007235470764882509,
+          "alternative_error": 0.15347111817700118
+        },
+        {
+          "id": "caption-5",
+          "phase": "mid",
+          "current_error": 0.008382426214132863,
+          "alternative_error": 0.37920220405052957
+        }
+      ]
+    },
+    "artifacts": [
+      {
+        "id": "opening-hook-entry",
+        "moment": "opening-hook",
+        "type": "png",
+        "phase": "entry",
+        "frame_index": 4,
+        "crop": [
+          42,
+          126,
+          608,
+          449
+        ],
+        "file": "opening-hook-entry.png",
+        "sha256": "37dd7d68da4161c3d207e082c9636d959e0740317723774c4768bb53bdfa3f7e"
+      },
+      {
+        "id": "opening-hook-mid",
+        "moment": "opening-hook",
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 20,
+        "crop": [
+          42,
+          126,
+          608,
+          449
+        ],
+        "file": "opening-hook-mid.png",
+        "sha256": "aaa38b68edaa6e8791ca6866d3939a3658e25130fbf9b097374296272c0d0031"
+      },
+      {
+        "id": "opening-hook-settled",
+        "moment": "opening-hook",
+        "type": "png",
+        "phase": "settled",
+        "frame_index": 26,
+        "crop": [
+          42,
+          126,
+          608,
+          449
+        ],
+        "file": "opening-hook-settled.png",
+        "sha256": "58c50c5e57bf634628282af3d8eb0e2b89c745374aeea251bb5812d64b220d10"
+      },
+      {
+        "id": "opening-hook-hold",
+        "moment": "opening-hook",
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 89,
+        "crop": [
+          42,
+          126,
+          608,
+          449
+        ],
+        "file": "opening-hook-hold.png",
+        "sha256": "30a551a8e57eb9f988c82d9e4ecd14ddcd0e1383f01286d41b93cd625efb4a38"
+      },
+      {
+        "id": "opening-hook-continuous",
+        "moment": "opening-hook",
+        "type": "clip",
+        "start_frame": 0,
+        "end_frame": 90,
+        "crop": [
+          42,
+          126,
+          608,
+          449
+        ],
+        "audio": "none",
+        "file": "opening-hook-continuous.mp4",
+        "sha256": "8d32d7c406c80ff0a45e5f9ee4da889e269b14898bcd9ab4c6a1226ae3f674a5"
+      },
+      {
+        "id": "caption-0-entry",
+        "moment": "caption-0",
+        "type": "png",
+        "phase": "entry",
+        "frame_index": 0,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-0-entry.png",
+        "sha256": "df66287c15b83f83568166975b305415db3c20c11db367145fa8ba8b2a01c697"
+      },
+      {
+        "id": "caption-0-mid",
+        "moment": "caption-0",
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 1,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-0-mid.png",
+        "sha256": "c6909147662b7f5f0a2330ccda672db7dd1c1483803c414a8f3d591cae152105"
+      },
+      {
+        "id": "caption-0-settled",
+        "moment": "caption-0",
+        "type": "png",
+        "phase": "settled",
+        "frame_index": 5,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-0-settled.png",
+        "sha256": "38b961808d18b3eece33a9901a8499498dfde9d9174f0cad880dada80909a5a3"
+      },
+      {
+        "id": "caption-0-hold",
+        "moment": "caption-0",
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 47,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-0-hold.png",
+        "sha256": "c4a6d7ed94e3888ae785cdead4a18f201c9d2c07759e3ade6fda822439a93589"
+      },
+      {
+        "id": "caption-0-continuous",
+        "moment": "caption-0",
+        "type": "clip",
+        "start_frame": 0,
+        "end_frame": 48,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "audio": "source_if_present",
+        "file": "caption-0-continuous.mp4",
+        "sha256": "1b0682adb5eb06424bc492214083d343b74e987d5008c665fb07e8237838cb0b"
+      },
+      {
+        "id": "caption-1-entry",
+        "moment": "caption-1",
+        "type": "png",
+        "phase": "entry",
+        "frame_index": 49,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-1-entry.png",
+        "sha256": "674d757ef806d57d27879d35c25c6888b403398e9281aff1170dc9c95e428ca6"
+      },
+      {
+        "id": "caption-1-mid",
+        "moment": "caption-1",
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 50,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-1-mid.png",
+        "sha256": "92372c2e136ac9b38b9b11f528237b5a1e1842a482b28469fdc3ad60ffa4a48a"
+      },
+      {
+        "id": "caption-1-settled",
+        "moment": "caption-1",
+        "type": "png",
+        "phase": "settled",
+        "frame_index": 54,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-1-settled.png",
+        "sha256": "901d3970e86457b8af30b420f355380abc4bef23bef34a34bbd40b1786d3276c"
+      },
+      {
+        "id": "caption-1-hold",
+        "moment": "caption-1",
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 89,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-1-hold.png",
+        "sha256": "400f748f2e076b23bf7c3256d11223e4a579c1f21a13eb03858285097c739769"
+      },
+      {
+        "id": "caption-1-continuous",
+        "moment": "caption-1",
+        "type": "clip",
+        "start_frame": 49,
+        "end_frame": 90,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "audio": "source_if_present",
+        "file": "caption-1-continuous.mp4",
+        "sha256": "2a0df23ce6506e4c8b25975f5324e3876eb47571d095634260c3defff8a81c25"
+      },
+      {
+        "id": "caption-2-entry",
+        "moment": "caption-2",
+        "type": "png",
+        "phase": "entry",
+        "frame_index": 91,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-2-entry.png",
+        "sha256": "9c626fd7e8e3cb8368977571849dc20cde2116f3da1e7221b60b93d72097f19c"
+      },
+      {
+        "id": "caption-2-mid",
+        "moment": "caption-2",
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 92,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-2-mid.png",
+        "sha256": "1981839ef33f30c95b9ffdbdc9d8aee3d4789fd1043ec0b0295b035d669892bf"
+      },
+      {
+        "id": "caption-2-settled",
+        "moment": "caption-2",
+        "type": "png",
+        "phase": "settled",
+        "frame_index": 96,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-2-settled.png",
+        "sha256": "29d6dde6352eaeef1cae9290a7d8a0748886918da441082b5522969f27f4187e"
+      },
+      {
+        "id": "caption-2-hold",
+        "moment": "caption-2",
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 133,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-2-hold.png",
+        "sha256": "9d66d0ddda6c7fab63ebb902c14d20dbebb562833a1514e612213247e4cc00c5"
+      },
+      {
+        "id": "caption-2-continuous",
+        "moment": "caption-2",
+        "type": "clip",
+        "start_frame": 91,
+        "end_frame": 134,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "audio": "source_if_present",
+        "file": "caption-2-continuous.mp4",
+        "sha256": "ab6b0f35a856b1b61dfa1be9079400568506da6309381d63c77c329ac29db2ad"
+      },
+      {
+        "id": "caption-3-entry",
+        "moment": "caption-3",
+        "type": "png",
+        "phase": "entry",
+        "frame_index": 142,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-3-entry.png",
+        "sha256": "e481ec3fbe6f76a321f403f7aa3ea18816f5631471b3c6e71729f2008591b73e"
+      },
+      {
+        "id": "caption-3-mid",
+        "moment": "caption-3",
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 143,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-3-mid.png",
+        "sha256": "bfc080b862e4cca86b1161b592c93feec7a639ebe3e609f03c91f6e9f82cc66d"
+      },
+      {
+        "id": "caption-3-settled",
+        "moment": "caption-3",
+        "type": "png",
+        "phase": "settled",
+        "frame_index": 147,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-3-settled.png",
+        "sha256": "d2095ee3f0b0a450d4674c0c38a9e5a5e6b5bf5dd3e650417c208faefe118804"
+      },
+      {
+        "id": "caption-3-hold",
+        "moment": "caption-3",
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 184,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-3-hold.png",
+        "sha256": "6b8889dbaef909f1092a50221758d12542a55415604612c4365353d42e22b4d3"
+      },
+      {
+        "id": "caption-3-continuous",
+        "moment": "caption-3",
+        "type": "clip",
+        "start_frame": 142,
+        "end_frame": 185,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "audio": "source_if_present",
+        "file": "caption-3-continuous.mp4",
+        "sha256": "c59315859b674b805809c174dad2cdf67ca19b26cd92319acaa7f1f7e6562562"
+      },
+      {
+        "id": "caption-4-entry",
+        "moment": "caption-4",
+        "type": "png",
+        "phase": "entry",
+        "frame_index": 185,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-4-entry.png",
+        "sha256": "1066ddd64669f4296dfbe2eeddfc435e7510ff1c4220f1b21e8bc46aff06f5b4"
+      },
+      {
+        "id": "caption-4-mid",
+        "moment": "caption-4",
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 186,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-4-mid.png",
+        "sha256": "bff03b77b252150990fe34a1266df82245825a87c2cf48363a283e7105c05f76"
+      },
+      {
+        "id": "caption-4-settled",
+        "moment": "caption-4",
+        "type": "png",
+        "phase": "settled",
+        "frame_index": 190,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-4-settled.png",
+        "sha256": "ae9c3e68bf11e38893564cee3f2d38e41931192c95ce46f5af7850b5a336dd5a"
+      },
+      {
+        "id": "caption-4-hold",
+        "moment": "caption-4",
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 207,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-4-hold.png",
+        "sha256": "977f0813c776164ed4e8d782977f1fc780c297570e34de6bca6efc8ee42187fb"
+      },
+      {
+        "id": "caption-4-continuous",
+        "moment": "caption-4",
+        "type": "clip",
+        "start_frame": 185,
+        "end_frame": 208,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "audio": "source_if_present",
+        "file": "caption-4-continuous.mp4",
+        "sha256": "d7f71ec4593993f19ff2ed2a2802e0cdcd8a4889ab0bd1f875a107eee173b1d3"
+      },
+      {
+        "id": "caption-5-entry",
+        "moment": "caption-5",
+        "type": "png",
+        "phase": "entry",
+        "frame_index": 214,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-5-entry.png",
+        "sha256": "fc587f1675f5263cc5e966ddd60464ce32db08dc4f156f64c0ff2364216621e1"
+      },
+      {
+        "id": "caption-5-mid",
+        "moment": "caption-5",
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 215,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-5-mid.png",
+        "sha256": "2d4da31f5b036c351aaf10783b2c0eea519f530fd7ee0ca1f6ce507510834386"
+      },
+      {
+        "id": "caption-5-settled",
+        "moment": "caption-5",
+        "type": "png",
+        "phase": "settled",
+        "frame_index": 219,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-5-settled.png",
+        "sha256": "addb060515dced6f2f1edb5cf6b3546389dc3f72f66c2c1242abcf47a7535379"
+      },
+      {
+        "id": "caption-5-hold",
+        "moment": "caption-5",
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 245,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "file": "caption-5-hold.png",
+        "sha256": "745a1aeb9caa9ae1c35b2672977121bdff72e87e8f0a28b4e4512eabd5ea4182"
+      },
+      {
+        "id": "caption-5-continuous",
+        "moment": "caption-5",
+        "type": "clip",
+        "start_frame": 214,
+        "end_frame": 246,
+        "crop": [
+          60,
+          602,
+          1160,
+          118
+        ],
+        "audio": "source_if_present",
+        "file": "caption-5-continuous.mp4",
+        "sha256": "63274448a1442b9c0801864979898bdb0b140d3c5dcf1d4cd0f11281c3c87303"
+      }
+    ],
+    "evidence_dir": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview-typography",
+    "ledger_file": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview-typography/evidence.json",
+    "template_file": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview-typography/review-template.json",
+    "limits": [
+      "Pixel diagnostics establish local change and current-media provenance, not aesthetic quality.",
+      "Reviewer identity, independence, actual playback and judgment are declared, not authenticated.",
+      "Image-embedded text must be declared; this gate does not certify that undeclared text was detected.",
+      "Image-layer pixel change does not itself prove embedded glyph motion; the reviewer must inspect the glyphs.",
+      "Environment marking classification is reviewed, not authenticated; titles, rules and warnings retain principal-text requirements.",
+      "Independent agent review is not human or user acceptance; user acceptance is not inferred."
+    ]
+  },
+  "picture_motion": {
+    "schema": 1,
+    "status": "pending_independent_review",
+    "diagnostic_status": "technical_only",
+    "scope": "picture only",
+    "delivery_ready": false,
+    "output": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview.mp4",
+    "output_sha256": "a5fd99a8aee2ab6326b92b685ad41d22edbe62f33063add87d6393087b967555",
+    "project_fingerprint": "c08c333d2e9025efea1a02056ab25e8d6e68ad3c51a13474c6b93e3c8dceb2d9",
+    "plan_sha256": "7d81c35cbfbba55ae97b0ee1a00d7d46e25adb8d52a4d5c976038e43829ef941",
+    "range": {
+      "start": 0,
+      "end": 8.6
+    },
+    "metadata": {
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "duration": 8.6
+    },
+    "plan": {
+      "schema": 1,
+      "status": "planned",
+      "scope": "picture only",
+      "delivery_ready": false,
+      "author_id": "claude-code-session-doorbell-b4",
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "scope_start": 0,
+      "scope_end": 8.6,
+      "shots": [
+        {
+          "shot": 0,
+          "id": "shot-0",
+          "kind": "state_reveal",
+          "intent": "Hook: on the doorbell camera, a figure in the narrator's jacket turns the key and steps through the opening door, back to the lens.",
+          "before": "Figure at the closed green door, key in the lock.",
+          "after": "Door half open onto a dark hallway; the figure steps over the threshold, face still hidden.",
+          "layer_ids": [
+            "hook-before",
+            "hook-after"
+          ],
+          "region": {
+            "x": 640,
+            "y": 20,
+            "w": 600,
+            "h": 590
+          },
+          "times": {
+            "before": 0.6,
+            "mid": 1.2,
+            "after": 1.45,
+            "hold": 2.7
+          },
+          "frame_indices": {
+            "before": 18,
+            "mid": 36,
+            "after": 44,
+            "hold": 81
+          },
+          "clip_start_frame": 0,
+          "clip_end_frame": 90,
+          "resources": [
+            {
+              "id": "hook-before",
+              "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/door-before-framed.jpg",
+              "sha256": "70f20b3425842d100d1c182ad6d314879241cb1d84021f34117a01fc313d49b9",
+              "asset_role": "story_candidate"
+            },
+            {
+              "id": "hook-after",
+              "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/door-after-framed.jpg",
+              "sha256": "5371f4ee19e262f45f336a064e452f741b172ae9eebd3130be634b7d0d29f84c",
+              "asset_role": "story_candidate"
+            }
+          ],
+          "full_scene_ids": [
+            "hook-before",
+            "hook-after"
+          ]
+        },
+        {
+          "shot": 1,
+          "id": "shot-1",
+          "kind": "state_reveal",
+          "intent": "The narrator at his office desk realises the clip shows him while he is twelve miles away.",
+          "before": "Tired, puzzled glance at the phone.",
+          "after": "Eyes wide, brows up, mouth open in shock, head pulled back.",
+          "layer_ids": [
+            "office-a",
+            "office-b"
+          ],
+          "region": {
+            "x": 420,
+            "y": 70,
+            "w": 360,
+            "h": 330
+          },
+          "times": {
+            "before": 4.6,
+            "mid": 5.15,
+            "after": 5.4,
+            "hold": 5.85
+          },
+          "frame_indices": {
+            "before": 138,
+            "mid": 155,
+            "after": 162,
+            "hold": 176
+          },
+          "clip_start_frame": 90,
+          "clip_end_frame": 180,
+          "resources": [
+            {
+              "id": "office-a",
+              "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/office-a.png",
+              "sha256": "5be16be8ac8892a5dec779d7dfccd038b06461373970344a9bd0139dbc09120a",
+              "asset_role": "story_candidate"
+            },
+            {
+              "id": "office-b",
+              "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/office-b.png",
+              "sha256": "4287c11921424cf2394cc81519b7df2330f696da721dfff4c96421d2ec34c318",
+              "asset_role": "story_candidate"
+            }
+          ],
+          "full_scene_ids": [
+            "office-a",
+            "office-b"
+          ]
+        },
+        {
+          "shot": 2,
+          "id": "shot-2",
+          "kind": "motivated_hold",
+          "intent": "Establish the narrator's dark, empty house: he lives alone.",
+          "before": "Dark single-story house, only the porch lantern lit.",
+          "after": "Same quiet house held while the narrator says he lives alone.",
+          "layer_ids": [
+            "house-exterior"
+          ],
+          "region": {
+            "x": 550,
+            "y": 160,
+            "w": 560,
+            "h": 330
+          },
+          "times": {
+            "before": 6.3,
+            "mid": 7,
+            "after": 7.6,
+            "hold": 8.3
+          },
+          "frame_indices": {
+            "before": 189,
+            "mid": 210,
+            "after": 228,
+            "hold": 249
+          },
+          "clip_start_frame": 180,
+          "clip_end_frame": 258,
+          "resources": [
+            {
+              "id": "house-exterior",
+              "path": "/home/user/stickman-animation/productions/doorbell-camera/film/art/house-exterior.png",
+              "sha256": "1826ad3686fb5ae3f2f976cc7da48d9d523f9f19fea5508f43bb89db761111d6",
+              "asset_role": "story_candidate"
+            }
+          ],
+          "full_scene_ids": [
+            "house-exterior"
+          ],
+          "reason": "A short reading hold on the empty house after the shock beat; the stillness is the point (nobody should be home).",
+          "supports_shot": 1
+        }
+      ],
+      "limits": [
+        "B4 shots have a hard three-second maximum, including motivated holds. Cuts, crops, captions and decorative motion do not establish a new principal-picture state; review continuous state duration across shot boundaries.",
+        "Pixel diagnostics establish visible local picture change and current-media provenance, not meaningful acting or aesthetic quality.",
+        "Real repetition, narrative causality, coherent anatomy/contact and long-form pacing require independent complete playback.",
+        "Known reference bytes and close whole-image copies are blocked. story_asset_origin independently checks each visible scene against the current story, including crops/composites and old scene or character reuse; a clean hash check does not prove originality.",
+        "Reviewer identity, independence, actual playback and judgment are declarations, not authenticated facts.",
+        "This is picture-only review. Typography, captions, sound, reference matching and user acceptance remain separate gates.",
+        "Tool or model limitations may be disclosed; they do not waive formal B4 requirements."
+      ]
+    },
+    "diagnostic": {
+      "status": "file_diagnostic_pass",
+      "diagnostic_status": "technical_only",
+      "scope": "picture only",
+      "delivery_ready": false,
+      "frames_checked": 258,
+      "max_mean": 0.0062113970588241075,
+      "paint": [
+        {
+          "shot": 0,
+          "kind": "state_reveal",
+          "members": [
+            {
+              "id": "hook-before",
+              "phases": [
+                {
+                  "phase": "before",
+                  "isolated": {
+                    "mean": 0.29887705352412913,
+                    "fraction": 0.9792792792792793
+                  },
+                  "visible": {
+                    "mean": 0.2917659424130178,
+                    "fraction": 0.9767567567567568
+                  }
+                },
+                {
+                  "phase": "mid",
+                  "isolated": {
+                    "mean": 0.29887705352412913,
+                    "fraction": 0.9792792792792793
+                  },
+                  "visible": {
+                    "mean": 0.14596137313785346,
+                    "fraction": 0.9242792792792793
+                  }
+                },
+                {
+                  "phase": "after",
+                  "isolated": {
+                    "mean": 0.29887705352412913,
+                    "fraction": 0.9792792792792793
+                  },
+                  "visible": {
+                    "mean": 0,
+                    "fraction": 0
+                  }
+                },
+                {
+                  "phase": "hold",
+                  "isolated": {
+                    "mean": 0.29887705352412913,
+                    "fraction": 0.9792792792792793
+                  },
+                  "visible": {
+                    "mean": 0,
+                    "fraction": 0
+                  }
+                }
+              ]
+            },
+            {
+              "id": "hook-after",
+              "phases": [
+                {
+                  "phase": "before",
+                  "isolated": {
+                    "mean": 0,
+                    "fraction": 0
+                  },
+                  "visible": {
+                    "mean": 0,
+                    "fraction": 0
+                  }
+                },
+                {
+                  "phase": "mid",
+                  "isolated": {
+                    "mean": 0.1289734440322651,
+                    "fraction": 0.8216666666666667
+                  },
+                  "visible": {
+                    "mean": 0.06898781134075134,
+                    "fraction": 0.536981981981982
+                  }
+                },
+                {
+                  "phase": "after",
+                  "isolated": {
+                    "mean": 0.25809809809809103,
+                    "fraction": 0.8943693693693694
+                  },
+                  "visible": {
+                    "mean": 0.13793434611081318,
+                    "fraction": 0.6902702702702703
+                  }
+                },
+                {
+                  "phase": "hold",
+                  "isolated": {
+                    "mean": 0.25809809809809103,
+                    "fraction": 0.8943693693693694
+                  },
+                  "visible": {
+                    "mean": 0.13793434611081318,
+                    "fraction": 0.6902702702702703
+                  }
+                }
+              ]
+            }
+          ],
+          "change": {
+            "mean": 0.14193870340928907,
+            "fraction": 0.6980630630630631
+          },
+          "held": {
+            "mean": 0.14193870340928907,
+            "fraction": 0.6980630630630631
+          },
+          "outside": {
+            "mean": 0.019619142572278866,
+            "fraction": 0.10028248587570622
+          },
+          "mid_from_before": {
+            "mean": 0.07099022551963605,
+            "fraction": 0.541981981981982
+          },
+          "mid_from_after": {
+            "mean": 0.07095577930872005,
+            "fraction": 0.5427027027027027
+          },
+          "composite": {
+            "mean": 0.13793434611081318,
+            "fraction": 0.6902702702702703
+          },
+          "composite_hold": {
+            "mean": 0.13793434611081318,
+            "fraction": 0.6902702702702703
+          },
+          "transition_samples": [
+            18,
+            22,
+            27,
+            31,
+            35,
+            40,
+            44
+          ],
+          "steps": [
+            {
+              "mean": 0,
+              "fraction": 0
+            },
+            {
+              "mean": 0,
+              "fraction": 0
+            },
+            {
+              "mean": 0,
+              "fraction": 0
+            },
+            {
+              "mean": 0.04747965612671482,
+              "fraction": 0.4380630630630631
+            },
+            {
+              "mean": 0.0928831184125293,
+              "fraction": 0.6056306306306306
+            },
+            {
+              "mean": 0.0020465171053411224,
+              "fraction": 0
+            }
+          ],
+          "global_registration": {
+            "original": 0.08078029009401218,
+            "best": 0.08078029009401218,
+            "ratio": 1,
+            "transform": {
+              "dx": 0,
+              "dy": 0,
+              "scale": 1
+            }
+          }
+        },
+        {
+          "shot": 1,
+          "kind": "state_reveal",
+          "members": [
+            {
+              "id": "office-a",
+              "phases": [
+                {
+                  "phase": "before",
+                  "isolated": {
+                    "mean": 0.32649290610553355,
+                    "fraction": 0.9429539295392954
+                  },
+                  "visible": {
+                    "mean": 0.32649290610553355,
+                    "fraction": 0.9429539295392954
+                  }
+                },
+                {
+                  "phase": "mid",
+                  "isolated": {
+                    "mean": 0.32649290610553355,
+                    "fraction": 0.9429539295392954
+                  },
+                  "visible": {
+                    "mean": 0.135694068051791,
+                    "fraction": 0.8136856368563685
+                  }
+                },
+                {
+                  "phase": "after",
+                  "isolated": {
+                    "mean": 0.32649290610553355,
+                    "fraction": 0.9429539295392954
+                  },
+                  "visible": {
+                    "mean": 0,
+                    "fraction": 0
+                  }
+                },
+                {
+                  "phase": "hold",
+                  "isolated": {
+                    "mean": 0.32649290610553355,
+                    "fraction": 0.9429539295392954
+                  },
+                  "visible": {
+                    "mean": 0,
+                    "fraction": 0
+                  }
+                }
+              ]
+            },
+            {
+              "id": "office-b",
+              "phases": [
+                {
+                  "phase": "before",
+                  "isolated": {
+                    "mean": 0,
+                    "fraction": 0
+                  },
+                  "visible": {
+                    "mean": 0,
+                    "fraction": 0
+                  }
+                },
+                {
+                  "phase": "mid",
+                  "isolated": {
+                    "mean": 0.19362187151283503,
+                    "fraction": 0.8197831978319783
+                  },
+                  "visible": {
+                    "mean": 0.04741413819366962,
+                    "fraction": 0.22113821138211381
+                  }
+                },
+                {
+                  "phase": "after",
+                  "isolated": {
+                    "mean": 0.3300524292824645,
+                    "fraction": 0.9308943089430894
+                  },
+                  "visible": {
+                    "mean": 0.0818197920541292,
+                    "fraction": 0.24905149051490516
+                  }
+                },
+                {
+                  "phase": "hold",
+                  "isolated": {
+                    "mean": 0.3300524292824645,
+                    "fraction": 0.9308943089430894
+                  },
+                  "visible": {
+                    "mean": 0.0818197920541292,
+                    "fraction": 0.24905149051490516
+                  }
+                }
+              ]
+            }
+          ],
+          "change": {
+            "mean": 0.0818197920541292,
+            "fraction": 0.24905149051490516
+          },
+          "held": {
+            "mean": 0.0818197920541292,
+            "fraction": 0.24905149051490516
+          },
+          "outside": {
+            "mean": 0.010031807758283667,
+            "fraction": 0.0032457188371166866
+          },
+          "mid_from_before": {
+            "mean": 0.04741413819366962,
+            "fraction": 0.22113821138211381
+          },
+          "mid_from_after": {
+            "mean": 0.034630249570470784,
+            "fraction": 0.19905149051490514
+          },
+          "composite": {
+            "mean": 0.0818197920541292,
+            "fraction": 0.24905149051490516
+          },
+          "composite_hold": {
+            "mean": 0.0818197920541292,
+            "fraction": 0.24905149051490516
+          },
+          "transition_samples": [
+            138,
+            142,
+            146,
+            150,
+            154,
+            158,
+            162
+          ],
+          "steps": [
+            {
+              "mean": 0,
+              "fraction": 0
+            },
+            {
+              "mean": 0,
+              "fraction": 0
+            },
+            {
+              "mean": 0,
+              "fraction": 0
+            },
+            {
+              "mean": 0.033602564783818845,
+              "fraction": 0.1981029810298103
+            },
+            {
+              "mean": 0.04529624315851051,
+              "fraction": 0.2176151761517615
+            },
+            {
+              "mean": 0.003651451547195198,
+              "fraction": 0
+            }
+          ],
+          "global_registration": {
+            "original": 0.023752183556104856,
+            "best": 0.023752183556104856,
+            "ratio": 1,
+            "transform": {
+              "dx": 0,
+              "dy": 0,
+              "scale": 1
+            }
+          }
+        },
+        {
+          "shot": 2,
+          "kind": "motivated_hold",
+          "members": [
+            {
+              "id": "house-exterior",
+              "phases": [
+                {
+                  "phase": "before",
+                  "isolated": {
+                    "mean": 0.19498306953303607,
+                    "fraction": 0.9118760757314974
+                  },
+                  "visible": {
+                    "mean": 0.19498306953303607,
+                    "fraction": 0.9118760757314974
+                  }
+                },
+                {
+                  "phase": "mid",
+                  "isolated": {
+                    "mean": 0.19498306953303607,
+                    "fraction": 0.9118760757314974
+                  },
+                  "visible": {
+                    "mean": 0.19498306953303607,
+                    "fraction": 0.9118760757314974
+                  }
+                },
+                {
+                  "phase": "after",
+                  "isolated": {
+                    "mean": 0.19498306953303607,
+                    "fraction": 0.9118760757314974
+                  },
+                  "visible": {
+                    "mean": 0.19498306953303607,
+                    "fraction": 0.9118760757314974
+                  }
+                },
+                {
+                  "phase": "hold",
+                  "isolated": {
+                    "mean": 0.19498306953303607,
+                    "fraction": 0.9118760757314974
+                  },
+                  "visible": {
+                    "mean": 0.19498306953303607,
+                    "fraction": 0.9118760757314974
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "phase_matches": [
+        {
+          "shot": 0,
+          "phase": "before",
+          "current_error": 0.0054249171357793665,
+          "alternative_error": 0.12057678789401576
+        },
+        {
+          "shot": 0,
+          "phase": "mid",
+          "current_error": 0.006177933516256146,
+          "alternative_error": 0.12048064672933466
+        },
+        {
+          "shot": 0,
+          "phase": "hold",
+          "current_error": 0.0057361316385836116,
+          "alternative_error": 0.20106948686784218
+        },
+        {
+          "shot": 1,
+          "phase": "before",
+          "current_error": 0.005911704762022857,
+          "alternative_error": 0.19678122144915364
+        },
+        {
+          "shot": 1,
+          "phase": "mid",
+          "current_error": 0.006608776844070939,
+          "alternative_error": 0.1551718020541581
+        },
+        {
+          "shot": 1,
+          "phase": "hold",
+          "current_error": 0.007177779248182518,
+          "alternative_error": 0.3040877243285767
+        }
+      ]
+    },
+    "artifacts": [
+      {
+        "id": "shot-0-before",
+        "shot": 0,
+        "type": "png",
+        "phase": "before",
+        "frame_index": 18,
+        "crop": [
+          640,
+          20,
+          600,
+          590
+        ],
+        "file": "shot-0-before.png",
+        "sha256": "08e5915e220ca43c0d08a60f51a175af8b61a02af495e1b7bfdd50dc6e33fa04"
+      },
+      {
+        "id": "shot-0-mid",
+        "shot": 0,
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 36,
+        "crop": [
+          640,
+          20,
+          600,
+          590
+        ],
+        "file": "shot-0-mid.png",
+        "sha256": "b5ceb175cbcb2a4d5d9bbab560b89d477a0afda370d5eeb0573f8c02f08930d1"
+      },
+      {
+        "id": "shot-0-after",
+        "shot": 0,
+        "type": "png",
+        "phase": "after",
+        "frame_index": 44,
+        "crop": [
+          640,
+          20,
+          600,
+          590
+        ],
+        "file": "shot-0-after.png",
+        "sha256": "eae9b47de8a56e8cac297f579f5eaad7d6020e75cc55e3b69d1de9ad2600d8e9"
+      },
+      {
+        "id": "shot-0-hold",
+        "shot": 0,
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 81,
+        "crop": [
+          640,
+          20,
+          600,
+          590
+        ],
+        "file": "shot-0-hold.png",
+        "sha256": "fb9932b90b13183e8ff860b8a7b35bae9b433632e40f9ef5330f55c7d9c3823e"
+      },
+      {
+        "id": "shot-0-continuous",
+        "shot": 0,
+        "type": "clip",
+        "start_frame": 0,
+        "end_frame": 90,
+        "crop": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "audio": "source_if_present",
+        "file": "shot-0-continuous.mp4",
+        "sha256": "cffe90f4a752595164134cdf1d990bffb5ca3ceda9a2b77292304504ef82aa57"
+      },
+      {
+        "id": "shot-1-before",
+        "shot": 1,
+        "type": "png",
+        "phase": "before",
+        "frame_index": 138,
+        "crop": [
+          420,
+          70,
+          360,
+          330
+        ],
+        "file": "shot-1-before.png",
+        "sha256": "6c975dc955aed00ae94713dcb95cef580171ac983b9a7c4a4d1879a824121d49"
+      },
+      {
+        "id": "shot-1-mid",
+        "shot": 1,
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 155,
+        "crop": [
+          420,
+          70,
+          360,
+          330
+        ],
+        "file": "shot-1-mid.png",
+        "sha256": "8cabea705009456679e47547547182cc266e126bbebe09c5fc9de13c96be677a"
+      },
+      {
+        "id": "shot-1-after",
+        "shot": 1,
+        "type": "png",
+        "phase": "after",
+        "frame_index": 162,
+        "crop": [
+          420,
+          70,
+          360,
+          330
+        ],
+        "file": "shot-1-after.png",
+        "sha256": "7756794743c465b5a542a72199a47e5e245be0f07244edb5d7dd37e0d9f1fb2c"
+      },
+      {
+        "id": "shot-1-hold",
+        "shot": 1,
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 176,
+        "crop": [
+          420,
+          70,
+          360,
+          330
+        ],
+        "file": "shot-1-hold.png",
+        "sha256": "e22392c9082270a742c75e2fe5f65de8926228e9a2406dbbf080e49975044987"
+      },
+      {
+        "id": "shot-1-continuous",
+        "shot": 1,
+        "type": "clip",
+        "start_frame": 90,
+        "end_frame": 180,
+        "crop": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "audio": "source_if_present",
+        "file": "shot-1-continuous.mp4",
+        "sha256": "9e8d94ac6a6863be274b6bb3904aebdddeda36979aa6fd099ef2fb72395df565"
+      },
+      {
+        "id": "shot-2-before",
+        "shot": 2,
+        "type": "png",
+        "phase": "before",
+        "frame_index": 189,
+        "crop": [
+          550,
+          160,
+          560,
+          330
+        ],
+        "file": "shot-2-before.png",
+        "sha256": "a20ca8d9f91fffe1b30bac43d0e7b344c7b219e0ae236173407e25c94f233c1d"
+      },
+      {
+        "id": "shot-2-mid",
+        "shot": 2,
+        "type": "png",
+        "phase": "mid",
+        "frame_index": 210,
+        "crop": [
+          550,
+          160,
+          560,
+          330
+        ],
+        "file": "shot-2-mid.png",
+        "sha256": "bda50d46ac0a86167ff8d633b49d198c85e1721e5faa781232f12b77bd7607d0"
+      },
+      {
+        "id": "shot-2-after",
+        "shot": 2,
+        "type": "png",
+        "phase": "after",
+        "frame_index": 228,
+        "crop": [
+          550,
+          160,
+          560,
+          330
+        ],
+        "file": "shot-2-after.png",
+        "sha256": "f93355b7678c0f76bf9398ae4d3561470b82778c37b6e742ca68c05eb8c31c62"
+      },
+      {
+        "id": "shot-2-hold",
+        "shot": 2,
+        "type": "png",
+        "phase": "hold",
+        "frame_index": 249,
+        "crop": [
+          550,
+          160,
+          560,
+          330
+        ],
+        "file": "shot-2-hold.png",
+        "sha256": "43b1fa52791ae95133f8fa6c70617c6605d0b38199f67de63d635d7d48a0cfef"
+      },
+      {
+        "id": "shot-2-continuous",
+        "shot": 2,
+        "type": "clip",
+        "start_frame": 180,
+        "end_frame": 258,
+        "crop": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "audio": "source_if_present",
+        "file": "shot-2-continuous.mp4",
+        "sha256": "f0825dec5c4afbf7816074ba74a8d135bf3208aa9bc35ab66b10c03171f60283"
+      }
+    ],
+    "evidence_dir": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview-picture",
+    "ledger_file": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview-picture/evidence.json",
+    "template_file": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview-picture/review-template.json",
+    "limits": [
+      "B4 shots have a hard three-second maximum, including motivated holds. Cuts, crops, captions and decorative motion do not establish a new principal-picture state; review continuous state duration across shot boundaries.",
+      "Pixel diagnostics establish visible local picture change and current-media provenance, not meaningful acting or aesthetic quality.",
+      "Real repetition, narrative causality, coherent anatomy/contact and long-form pacing require independent complete playback.",
+      "Known reference bytes and close whole-image copies are blocked. story_asset_origin independently checks each visible scene against the current story, including crops/composites and old scene or character reuse; a clean hash check does not prove originality.",
+      "Reviewer identity, independence, actual playback and judgment are declarations, not authenticated facts.",
+      "This is picture-only review. Typography, captions, sound, reference matching and user acceptance remain separate gates.",
+      "Tool or model limitations may be disclosed; they do not waive formal B4 requirements."
+    ]
+  },
+  "visual_acceptance": "pending_independent_review",
+  "delivery_ready": false,
+  "voice_identity": {
+    "name": "Brian",
+    "id": "nPczCjzI2devNBz1zQrb",
+    "evidence": "project metadata; source identity must be verified before generation"
+  }
+}

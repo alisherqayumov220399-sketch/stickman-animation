@@ -1,0 +1,22 @@
+{
+  "schema": "b4-opening-audio-diagnostic-v1",
+  "file": "/home/user/stickman-animation/productions/doorbell-camera/film/output/preview.mp4",
+  "sha256": "a5fd99a8aee2ab6326b92b685ad41d22edbe62f33063add87d6393087b967555",
+  "filter": "mono, highpass 250 Hz, lowpass 5000 Hz; not a physical phone test",
+  "status": "diagnostic_pass",
+  "first_perceptible_onset_seconds": 0.04,
+  "longest_quiet_gap_seconds": 0.04,
+  "flagged_gaps": [],
+  "findings": [],
+  "analyzed_seconds": 3,
+  "thresholds": {
+    "window_ms": 20,
+    "sustained_onset_ms": 40,
+    "onset_deadline_ms": 100,
+    "onset_rms_dbfs": -36,
+    "quiet_rms_dbfs": -44,
+    "quiet_gap_ms": 600
+  },
+  "physical_listening": "not performed",
+  "human_acceptance": "not implied"
+}

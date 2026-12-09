@@ -1,0 +1,5 @@
+# Regenerable render intermediates (re-created by `autopilot.mjs preview`)
+film/output/cache/
+film/output/preview-picture/
+film/output/preview-typography/
+film/output/checkpoint.json

@@ -1,0 +1,16 @@
+{
+  "setup": "9:14 P.M.",
+  "payoff": "THAT'S NOT ME",
+  "before": "art/door-before-framed.jpg",
+  "after": "art/door-after-framed.jpg",
+  "meaning": "Doorbell-camera view: the figure in the narrator's gray jacket and backpack turns the key and steps through the opening front door, back to the lens.",
+  "width": 1280,
+  "height": 720,
+  "duration": 3,
+  "region": {
+    "x": 640,
+    "y": 20,
+    "w": 600,
+    "h": 590
+  }
+}

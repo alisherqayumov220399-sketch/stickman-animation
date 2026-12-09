@@ -1,0 +1,729 @@
+{
+  "version": 1,
+  "style": "B4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "voice": {
+    "path": "narration.wav",
+    "lead": 0,
+    "tail": 0.4,
+    "name": "Brian",
+    "id": "nPczCjzI2devNBz1zQrb"
+  },
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.594,
+      "text": "At 9:14 p.m.,"
+    },
+    {
+      "start": 1.614,
+      "end": 2.999,
+      "text": "my doorbell camera showed me"
+    },
+    {
+      "start": 3.019,
+      "end": 4.464,
+      "text": "unlocking my front door."
+    },
+    {
+      "start": 4.725,
+      "end": 6.145,
+      "text": "I was still twelve miles away,"
+    },
+    {
+      "start": 6.165,
+      "end": 6.926,
+      "text": "at work."
+    },
+    {
+      "start": 7.117,
+      "end": 8.18,
+      "text": "I live alone."
+    },
+    {
+      "start": 8.626,
+      "end": 9.21,
+      "text": "Every night,"
+    },
+    {
+      "start": 9.23,
+      "end": 10.928,
+      "text": "I get home around 9:50,"
+    },
+    {
+      "start": 10.948,
+      "end": 12.612,
+      "text": "in the same gray jacket,"
+    },
+    {
+      "start": 12.632,
+      "end": 13.866,
+      "text": "and I always drop my keys"
+    },
+    {
+      "start": 13.886,
+      "end": 14.797,
+      "text": "on the porch."
+    },
+    {
+      "start": 14.872,
+      "end": 16.06,
+      "text": "The only spare is under a"
+    },
+    {
+      "start": 16.08,
+      "end": 17.874,
+      "text": "ceramic frog by the steps."
+    },
+    {
+      "start": 18.228,
+      "end": 19.717,
+      "text": "Lately, little things had felt"
+    },
+    {
+      "start": 19.737,
+      "end": 20.393,
+      "text": "off."
+    },
+    {
+      "start": 20.654,
+      "end": 22.074,
+      "text": "Leftovers I didn't remember"
+    },
+    {
+      "start": 22.094,
+      "end": 22.785,
+      "text": "eating."
+    },
+    {
+      "start": 22.918,
+      "end": 24.779,
+      "text": "The thermostat at sixty-eight,"
+    },
+    {
+      "start": 24.799,
+      "end": 26.535,
+      "text": "when I keep it at seventy-two."
+    },
+    {
+      "start": 27.098,
+      "end": 28.54,
+      "text": "Last month I lost my gray"
+    },
+    {
+      "start": 28.56,
+      "end": 30.061,
+      "text": "jacket, so I bought the same"
+    },
+    {
+      "start": 30.081,
+      "end": 30.633,
+      "text": "one."
+    },
+    {
+      "start": 30.987,
+      "end": 31.594,
+      "text": "That morning,"
+    },
+    {
+      "start": 31.614,
+      "end": 33.092,
+      "text": "I'd finally turned on doorbell"
+    },
+    {
+      "start": 33.112,
+      "end": 33.8,
+      "text": "alerts."
+    },
+    {
+      "start": 33.82,
+      "end": 34.38,
+      "text": "In the clip,"
+    },
+    {
+      "start": 34.4,
+      "end": 35.765,
+      "text": "the man had my jacket."
+    },
+    {
+      "start": 36.026,
+      "end": 37.225,
+      "text": "He lifted the frog,"
+    },
+    {
+      "start": 37.245,
+      "end": 38.435,
+      "text": "took the spare,"
+    },
+    {
+      "start": 38.51,
+      "end": 39.944,
+      "text": "and dropped it on the mat."
+    },
+    {
+      "start": 40.136,
+      "end": 41.848,
+      "text": "Exactly the way I do."
+    },
+    {
+      "start": 42.04,
+      "end": 43.509,
+      "text": "Then he walked inside."
+    },
+    {
+      "start": 43.862,
+      "end": 45.424,
+      "text": "He never looked at the camera."
+    },
+    {
+      "start": 45.499,
+      "end": 46.457,
+      "text": "Not once."
+    },
+    {
+      "start": 47.02,
+      "end": 48.57,
+      "text": "I called 911."
+    },
+    {
+      "start": 48.645,
+      "end": 49.566,
+      "text": "Twenty-five minutes,"
+    },
+    {
+      "start": 49.586,
+      "end": 50.428,
+      "text": "they said."
+    },
+    {
+      "start": 50.991,
+      "end": 52.097,
+      "text": "I drove home with the app"
+    },
+    {
+      "start": 52.117,
+      "end": 52.796,
+      "text": "open."
+    },
+    {
+      "start": 53.15,
+      "end": 53.827,
+      "text": "Halfway there,"
+    },
+    {
+      "start": 53.847,
+      "end": 55.084,
+      "text": "my phone buzzed."
+    },
+    {
+      "start": 55.275,
+      "end": 56.604,
+      "text": "Living-room camera."
+    },
+    {
+      "start": 56.738,
+      "end": 58.076,
+      "text": "He was on my couch."
+    },
+    {
+      "start": 58.096,
+      "end": 59.121,
+      "text": "On the left side,"
+    },
+    {
+      "start": 59.141,
+      "end": 60.447,
+      "text": "where I always sit."
+    },
+    {
+      "start": 60.522,
+      "end": 62.003,
+      "text": "Eating my leftovers."
+    },
+    {
+      "start": 62.136,
+      "end": 63.268,
+      "text": "Another buzz."
+    },
+    {
+      "start": 63.401,
+      "end": 65.393,
+      "text": "Thermostat set to sixty-eight."
+    },
+    {
+      "start": 65.839,
+      "end": 67.491,
+      "text": "Then he walked into the hallway,"
+    },
+    {
+      "start": 67.511,
+      "end": 68.896,
+      "text": "looked up at the ceiling,"
+    },
+    {
+      "start": 68.916,
+      "end": 70.455,
+      "text": "and the camera went black."
+    },
+    {
+      "start": 71.018,
+      "end": 72.785,
+      "text": "At 9:51, I pulled into the"
+    },
+    {
+      "start": 72.805,
+      "end": 73.671,
+      "text": "driveway."
+    },
+    {
+      "start": 73.699,
+      "end": 74.933,
+      "text": "The house was dark."
+    },
+    {
+      "start": 74.953,
+      "end": 76.234,
+      "text": "The door was locked."
+    },
+    {
+      "start": 76.254,
+      "end": 77.592,
+      "text": "But the couch cushion was still"
+    },
+    {
+      "start": 77.612,
+      "end": 78.315,
+      "text": "warm."
+    },
+    {
+      "start": 78.39,
+      "end": 79.113,
+      "text": "In the hallway,"
+    },
+    {
+      "start": 79.133,
+      "end": 80.379,
+      "text": "a gray sleeve hung from the"
+    },
+    {
+      "start": 80.399,
+      "end": 81.426,
+      "text": "attic hatch."
+    },
+    {
+      "start": 81.56,
+      "end": 82.712,
+      "text": "I pulled down the ladder and"
+    },
+    {
+      "start": 82.732,
+      "end": 83.656,
+      "text": "climbed up."
+    },
+    {
+      "start": 83.684,
+      "end": 85.037,
+      "text": "A sleeping bag."
+    },
+    {
+      "start": 85.17,
+      "end": 86.082,
+      "text": "My mail."
+    },
+    {
+      "start": 86.215,
+      "end": 87.301,
+      "text": "Food wrappers."
+    },
+    {
+      "start": 87.376,
+      "end": 89.101,
+      "text": "And a notebook full of me."
+    },
+    {
+      "start": 89.176,
+      "end": 90.433,
+      "text": "\"Drops keys."
+    },
+    {
+      "start": 90.453,
+      "end": 91.725,
+      "text": "Sits on the left."
+    },
+    {
+      "start": 91.8,
+      "end": 93.165,
+      "text": "Keeps it too warm.\""
+    },
+    {
+      "start": 93.867,
+      "end": 95.46,
+      "text": "The first entry was eleven months"
+    },
+    {
+      "start": 95.48,
+      "end": 96.018,
+      "text": "old."
+    },
+    {
+      "start": 96.038,
+      "end": 97.82,
+      "text": "He hadn't broken in tonight."
+    },
+    {
+      "start": 97.849,
+      "end": 99.155,
+      "text": "He'd been living here."
+    },
+    {
+      "start": 99.23,
+      "end": 101.187,
+      "text": "The police searched every room."
+    },
+    {
+      "start": 101.378,
+      "end": 102.522,
+      "text": "He was gone."
+    },
+    {
+      "start": 102.969,
+      "end": 104.446,
+      "text": "Later, I found one more doorbell"
+    },
+    {
+      "start": 104.466,
+      "end": 105.076,
+      "text": "clip."
+    },
+    {
+      "start": 105.337,
+      "end": 106.888,
+      "text": "9:52 p.m."
+    },
+    {
+      "start": 107.334,
+      "end": 109.349,
+      "text": "Me, walking up my driveway."
+    },
+    {
+      "start": 109.482,
+      "end": 110.252,
+      "text": "And behind me,"
+    },
+    {
+      "start": 110.272,
+      "end": 111.285,
+      "text": "at the edge of the porch"
+    },
+    {
+      "start": 111.305,
+      "end": 113.169,
+      "text": "light, a man in my jacket."
+    },
+    {
+      "start": 113.43,
+      "end": 114.42,
+      "text": "For eleven months,"
+    },
+    {
+      "start": 114.44,
+      "end": 116.095,
+      "text": "he never looked at the camera."
+    },
+    {
+      "start": 116.123,
+      "end": 117.624,
+      "text": "This time, he looked straight into"
+    },
+    {
+      "start": 117.644,
+      "end": 118.161,
+      "text": "it."
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "layers": [
+        {
+          "id": "hook-before",
+          "type": "image",
+          "path": "art/door-before-framed.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "id": "hook-after",
+          "type": "image",
+          "path": "art/door-after-framed.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "from": 1.05,
+          "keys": [
+            {
+              "t": 1.05,
+              "alpha": 0
+            },
+            {
+              "t": 1.35,
+              "alpha": 1
+            }
+          ]
+        },
+        {
+          "id": "hook-shadow",
+          "type": "shadow",
+          "x": 0,
+          "y": 0,
+          "w": 760,
+          "h": 720
+        },
+        {
+          "id": "hook-setup",
+          "type": "text",
+          "b4Hook": "setup",
+          "text": "9:14 P.M.",
+          "x": 60,
+          "y": 144,
+          "w": 550,
+          "size": 62,
+          "bold": true,
+          "color": "#fff3df"
+        },
+        {
+          "id": "hook-payoff",
+          "type": "text",
+          "b4Hook": "payoff",
+          "text": "THAT'S NOT ME",
+          "x": 60,
+          "y": 324,
+          "w": 550,
+          "size": 96,
+          "bold": true,
+          "color": "#ee695b",
+          "from": 0.65,
+          "pivotX": 275,
+          "pivotY": 110.39999999999999,
+          "keys": [
+            {
+              "t": 0.65,
+              "scaleX": 1.035,
+              "scaleY": 1.035
+            },
+            {
+              "t": 0.8500000000000001,
+              "scaleX": 1,
+              "scaleY": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 3.0,
+      "end": 6.0,
+      "layers": [
+        {
+          "id": "office-a",
+          "type": "image",
+          "path": "art/office-a.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "id": "office-b",
+          "type": "image",
+          "path": "art/office-b.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "from": 2.0,
+          "keys": [
+            {
+              "t": 2.0,
+              "alpha": 0
+            },
+            {
+              "t": 2.3,
+              "alpha": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 6.0,
+      "end": 8.6,
+      "layers": [
+        {
+          "id": "house-exterior",
+          "type": "image",
+          "path": "art/house-exterior.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "kind": "file",
+      "path": "sound/key-lock.wav",
+      "time": 0.35,
+      "gain": 0.45
+    },
+    {
+      "kind": "file",
+      "path": "sound/door-open.ogg",
+      "time": 1.05,
+      "gain": 0.4
+    },
+    {
+      "kind": "file",
+      "path": "sound/phone.wav",
+      "time": 3.05,
+      "gain": 0.3
+    }
+  ],
+  "ambience": [
+    {
+      "path": "sound/night-outdoor.ogg",
+      "start": 0,
+      "end": 3.0,
+      "gain": 0.06,
+      "fadeIn": 0.2,
+      "fadeOut": 0.15
+    },
+    {
+      "path": "sound/office-drone.wav",
+      "start": 3.0,
+      "end": 6.0,
+      "gain": 0.05,
+      "fadeIn": 0.1,
+      "fadeOut": 0.15
+    },
+    {
+      "path": "sound/night-outdoor.ogg",
+      "start": 6.0,
+      "end": 8.6,
+      "gain": 0.06,
+      "offset": 5,
+      "fadeIn": 0.15,
+      "fadeOut": 0.3
+    }
+  ],
+  "dialogue": [],
+  "audio_cuts": [],
+  "picture_motion": {
+    "author_id": "claude-code-session-doorbell-b4",
+    "shots": [
+      {
+        "shot": 0,
+        "kind": "state_reveal",
+        "intent": "Hook: on the doorbell camera, a figure in the narrator's jacket turns the key and steps through the opening door, back to the lens.",
+        "before": "Figure at the closed green door, key in the lock.",
+        "after": "Door half open onto a dark hallway; the figure steps over the threshold, face still hidden.",
+        "layer_ids": [
+          "hook-before",
+          "hook-after"
+        ],
+        "region": {
+          "x": 640,
+          "y": 20,
+          "w": 600,
+          "h": 590
+        },
+        "times": {
+          "before": 0.6,
+          "mid": 1.2,
+          "after": 1.45,
+          "hold": 2.7
+        }
+      },
+      {
+        "shot": 1,
+        "kind": "state_reveal",
+        "intent": "The narrator at his office desk realises the clip shows him while he is twelve miles away.",
+        "before": "Tired, puzzled glance at the phone.",
+        "after": "Eyes wide, brows up, mouth open in shock, head pulled back.",
+        "layer_ids": [
+          "office-a",
+          "office-b"
+        ],
+        "region": {
+          "x": 420,
+          "y": 70,
+          "w": 360,
+          "h": 330
+        },
+        "times": {
+          "before": 4.6,
+          "mid": 5.15,
+          "after": 5.4,
+          "hold": 5.85
+        }
+      },
+      {
+        "shot": 2,
+        "kind": "motivated_hold",
+        "intent": "Establish the narrator's dark, empty house: he lives alone.",
+        "before": "Dark single-story house, only the porch lantern lit.",
+        "after": "Same quiet house held while the narrator says he lives alone.",
+        "reason": "A short reading hold on the empty house after the shock beat; the stillness is the point (nobody should be home).",
+        "supports_shot": 1,
+        "layer_ids": [
+          "house-exterior"
+        ],
+        "region": {
+          "x": 550,
+          "y": 160,
+          "w": 560,
+          "h": 330
+        },
+        "times": {
+          "before": 6.3,
+          "mid": 7.0,
+          "after": 7.6,
+          "hold": 8.3
+        }
+      }
+    ]
+  },
+  "opening": {
+    "version": 1,
+    "preset": "b4-hook-v1",
+    "shadow": "hook-shadow",
+    "setup": "hook-setup",
+    "payoff": "hook-payoff",
+    "picture": {
+      "before": "hook-before",
+      "after": "hook-after",
+      "meaning": "Doorbell-camera view: the figure in the narrator's gray jacket and backpack turns the key and steps through the opening front door, back to the lens.",
+      "region": {
+        "x": 640,
+        "y": 20,
+        "w": 600,
+        "h": 590
+      }
+    }
+  },
+  "typography": {
+    "author_id": "claude-code-session-doorbell-b4"
+  },
+  "music": {
+    "path": "sound/music-classic-horror-1.mp3",
+    "gain": 0.06
+  }
+}
