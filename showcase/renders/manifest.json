@@ -1,0 +1,93 @@
+{
+  "about": "Offline demo renders of the Stickman Video Director skill; regenerate with bash showcase/render-demos.sh",
+  "toolchain": {
+    "node": "v22.23.5",
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5",
+    "python": "3.12.3",
+    "pillow": "11.3.0",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "platform": "Linux x86_64"
+  },
+  "demos": {
+    "b1": {
+      "kind": "preview stage (the skill renders a final video only after approval)",
+      "full_decode": "pass",
+      "captions": 9,
+      "motion_gate": {
+        "window_s": 2.25,
+        "step_s": 0.25,
+        "windows_passed": 58,
+        "min_changed_pixels": 10
+      },
+      "visual_acceptance": "pending_independent_review",
+      "delivery_ready": false,
+      "file": "b1-narrated-preview.mp4",
+      "render_seconds": 21,
+      "resolution": "1280x720",
+      "fps": 30.0,
+      "video_codec": "h264",
+      "audio": "aac 48000 Hz, 1 ch",
+      "duration_s": 16.4,
+      "bytes": 746919,
+      "sha256": "0890313bde6d598b3f948eb6071832a462824910d344c1123108e75a80acc724"
+    },
+    "b5": {
+      "verification": {
+        "passed": true,
+        "dense_samples": 1001,
+        "max_human_bone_error": 1.4210854715202004e-13,
+        "shared_contact_checks": [
+          "paw-wrist",
+          "reading-hand-book",
+          "chin-support-hand",
+          "continuous-launch"
+        ]
+      },
+      "file": "b5-causal-interruption.mp4",
+      "render_seconds": 98,
+      "resolution": "1920x1080",
+      "fps": 30.0,
+      "video_codec": "h264",
+      "audio": "none",
+      "duration_s": 10.0,
+      "bytes": 565632,
+      "sha256": "f0e28220cc381262c25a1255781cc285638e9ae07caee489062ee891d7899832"
+    },
+    "b6": {
+      "purpose": "example-reproduction",
+      "new_story": false,
+      "status": "automated_checks_passed_pending_visual_and_user_review",
+      "checked_frames": 600,
+      "arm_poses_checked": 2742,
+      "straight_leg_poses_checked": 968,
+      "max_independent_prop_contact_error_px": 2.5421149729252077e-13,
+      "file": "b6-hong-kong-v90-preview.mp4",
+      "render_seconds": 127,
+      "resolution": "1280x720",
+      "fps": 30.0,
+      "video_codec": "h264",
+      "audio": "aac 48000 Hz, 2 ch",
+      "duration_s": 9.933,
+      "bytes": 4376180,
+      "sha256": "4e5b24369ca3ffb8f22b75b306560d5cb5b0032a141590a709cf0e64c211e344"
+    },
+    "b8": {
+      "kind": "replay of the approved film (unchanged upstream example)",
+      "ssim_vs_approved_film": {
+        "frames": 1200,
+        "mean": 0.9931,
+        "min": 0.9869
+      },
+      "file": "b8-midas-replay.mp4",
+      "render_seconds": 137,
+      "resolution": "1280x720",
+      "fps": 60.0,
+      "video_codec": "h264",
+      "audio": "aac 48000 Hz, 2 ch",
+      "duration_s": 20.0,
+      "bytes": 8675596,
+      "sha256": "f9b0226f2cea7e6a19885c90d0a17b262397260da9fe7e613b007160b425f298"
+    }
+  }
+}
